@@ -1,0 +1,902 @@
+[
+  {
+    "type": "IAS_ROW_FORMULA_OVERWRITTEN",
+    "unit": "KPAS",
+    "pkd": "Larut, Matang dan Selama",
+    "sheet": "LMS ",
+    "sheet_val": 556.0,
+    "true_val": 467.0,
+    "diff": -89.0,
+    "formula": "Row E != C*D"
+  },
+  {
+    "type": "IAS_ROW_FORMULA_OVERWRITTEN",
+    "unit": "KPAS",
+    "pkd": "Kerian",
+    "sheet": "KERIAN ",
+    "sheet_val": 385.0,
+    "true_val": 609.0,
+    "diff": 224.0,
+    "formula": "Row E != C*D"
+  },
+  {
+    "type": "IAS_ROW_FORMULA_OVERWRITTEN",
+    "unit": "KPAS",
+    "pkd": "Hilir Perak",
+    "sheet": "HILIR PERAK ",
+    "sheet_val": 431.0,
+    "true_val": 236.5,
+    "diff": -194.5,
+    "formula": "Row E != C*D"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "MCH",
+    "pkd": "Larut, Matang dan Selama",
+    "sheet": "LMS",
+    "sheet_val": 2.115792846,
+    "true_val": 1.0144706505696721,
+    "diff": -1.101322195430328,
+    "formula": "=SUM(F22,F30,F39)"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "MCH",
+    "pkd": "Kinta",
+    "sheet": "KINTA",
+    "sheet_val": 2.52128273,
+    "true_val": 1.5119897710988934,
+    "diff": -1.0092929589011064,
+    "formula": "=SUM(F22,F30,F39)"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "MCH",
+    "pkd": "Manjung",
+    "sheet": "MANJUNG",
+    "sheet_val": 1.905887186,
+    "true_val": 0.7732052722111251,
+    "diff": -1.1326819137888748,
+    "formula": "=SUM(F22,F30,F39)"
+  },
+  {
+    "type": "SUMMARY_VS_SHEET_ACT24_MISMATCH",
+    "unit": "MCH",
+    "pkd": "Manjung",
+    "sheet": "MANJUNG",
+    "sheet_val": 1.0,
+    "summary_val": 1.905887186,
+    "diff": 0.905887186,
+    "formula": "=MANJUNG!F40"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "MCH",
+    "pkd": "Kuala Kangsar",
+    "sheet": "KUALA KANGSAR",
+    "sheet_val": 1.721697597,
+    "true_val": 0.5302353048222224,
+    "diff": -1.1914622921777775,
+    "formula": "=SUM(F22,F30,F39)"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "MCH",
+    "pkd": "Kerian",
+    "sheet": "KERIAN",
+    "sheet_val": 1.750056315,
+    "true_val": 0.573289117424165,
+    "diff": -1.176767197575835,
+    "formula": "=SUM(F22,F30,F39)"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "MCH",
+    "pkd": "Kampar",
+    "sheet": "KAMPAR",
+    "sheet_val": 1.726442994,
+    "true_val": 0.5429954769011957,
+    "diff": -1.1834475170988044,
+    "formula": "=SUM(F22,F30,F39)"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "MCH",
+    "pkd": "Batang Padang",
+    "sheet": "BTG PDG",
+    "sheet_val": 1.775999711,
+    "true_val": 0.6065720221142624,
+    "diff": -1.1694276888857376,
+    "formula": "=SUM(F22,F30,F39)"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "MCH",
+    "pkd": "Muallim",
+    "sheet": "MUALLIM",
+    "sheet_val": 1.717009032,
+    "true_val": 0.5242203220469035,
+    "diff": -1.1927887099530965,
+    "formula": "=SUM(F22,F30,F39)"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "MCH",
+    "pkd": "Hulu Perak",
+    "sheet": "HULU PERAK",
+    "sheet_val": 1.724084503,
+    "true_val": 0.5332974778714756,
+    "diff": -1.1907870251285244,
+    "formula": "=SUM(F22,F30,F39)"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "MCH",
+    "pkd": "Perak Tengah",
+    "sheet": "PERAK TENGAH",
+    "sheet_val": 1.809018579,
+    "true_val": 0.648932082628932,
+    "diff": -1.160086496371068,
+    "formula": "=SUM(F22,F30,F40)"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "MCH",
+    "pkd": "Hilir Perak",
+    "sheet": "HILIR PERAK",
+    "sheet_val": 1.764207259,
+    "true_val": 0.591443429073309,
+    "diff": -1.172763829926691,
+    "formula": "=SUM(F22,F30,F39)"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "MCH",
+    "pkd": "Bagan Datuk",
+    "sheet": "BAGAN DATUK",
+    "sheet_val": 1.712263635,
+    "true_val": 0.524804710810989,
+    "diff": -1.187458924189011,
+    "formula": "=SUM(F22,F30,F39)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_HSA_SUM",
+    "unit": "PRIMER",
+    "pkd": "Larut, Matang dan Selama",
+    "sheet": "PKD LARUT MATANG SELAMA",
+    "sheet_val": 0.6810141509,
+    "true_val": 0.8508254716981132,
+    "diff": 0.16981132079811323,
+    "formula": "=SUM(F13:F17)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_CAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Larut, Matang dan Selama",
+    "sheet": "PKD LARUT MATANG SELAMA",
+    "sheet_val": 0.2676886792,
+    "true_val": 0.496462264216,
+    "diff": 0.22877358501599998,
+    "formula": "=SUM(D23:D25)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_IAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Larut, Matang dan Selama",
+    "sheet": "PKD LARUT MATANG SELAMA",
+    "sheet_val": 1120.0,
+    "true_val": 1332.0,
+    "diff": 212.0,
+    "formula": "=SUM(E33:E41)"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "PRIMER",
+    "pkd": "Larut, Matang dan Selama",
+    "sheet": "PKD LARUT MATANG SELAMA",
+    "sheet_val": 1.590329049,
+    "true_val": 2.475072909060161,
+    "diff": 0.8847438600601609,
+    "formula": "=F21*F31+F53"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_HSA_SUM",
+    "unit": "PRIMER",
+    "pkd": "Kinta",
+    "sheet": "PKD KINTA",
+    "sheet_val": 2.294516509,
+    "true_val": 2.483195754716981,
+    "diff": 0.18867924571698103,
+    "formula": "=SUM(F13:F18)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_CAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Kinta",
+    "sheet": "PKD KINTA",
+    "sheet_val": 0.2676886792,
+    "true_val": 0.496462264216,
+    "diff": 0.22877358501599998,
+    "formula": "=SUM(D23:D25)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_IAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Kinta",
+    "sheet": "PKD KINTA",
+    "sheet_val": 1264.0,
+    "true_val": 1992.0,
+    "diff": 728.0,
+    "formula": "=SUM(E33:E41)"
+  },
+  {
+    "type": "IAS_ROW_FORMULA_OVERWRITTEN",
+    "unit": "PRIMER",
+    "pkd": "Kinta",
+    "sheet": "PKD KINTA",
+    "sheet_val": 1992.0,
+    "true_val": 2016.0,
+    "diff": 24.0,
+    "formula": "Row E != C*D"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "PRIMER",
+    "pkd": "Kinta",
+    "sheet": "PKD KINTA",
+    "sheet_val": 3.878535837,
+    "true_val": 6.106027131563749,
+    "diff": 2.2274912945637495,
+    "formula": "=F21*F31+F53"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_HSA_SUM",
+    "unit": "PRIMER",
+    "pkd": "Manjung",
+    "sheet": "PKD MANJUNG",
+    "sheet_val": 1.024960692,
+    "true_val": 1.2277908805031446,
+    "diff": 0.2028301885031445,
+    "formula": "=SUM(F13:F17)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_CAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Manjung",
+    "sheet": "PKD MANJUNG",
+    "sheet_val": 0.2676886792,
+    "true_val": 0.496462264216,
+    "diff": 0.22877358501599998,
+    "formula": "=SUM(D23:D25)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_IAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Manjung",
+    "sheet": "PKD MANJUNG",
+    "sheet_val": 1164.0,
+    "true_val": 1564.0,
+    "diff": 400.0,
+    "formula": "=SUM(E33:E41)"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "PRIMER",
+    "pkd": "Manjung",
+    "sheet": "PKD MANJUNG",
+    "sheet_val": 2.085945017,
+    "true_val": 3.3604992417684927,
+    "diff": 1.274554224768493,
+    "formula": "=F21*F31+F53"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_HSA_SUM",
+    "unit": "PRIMER",
+    "pkd": "Kuala Kangsar",
+    "sheet": "PKD KUALA KANGSAR",
+    "sheet_val": 1.086871069,
+    "true_val": 1.6764937106918238,
+    "diff": 0.5896226416918238,
+    "formula": "=SUM(F13:F17)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_CAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Kuala Kangsar",
+    "sheet": "PKD KUALA KANGSAR",
+    "sheet_val": 0.2676886792,
+    "true_val": 0.630896226518,
+    "diff": 0.36320754731800003,
+    "formula": "=SUM(D23:D25)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_IAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Kuala Kangsar",
+    "sheet": "PKD KUALA KANGSAR",
+    "sheet_val": 1209.0,
+    "true_val": 1485.0,
+    "diff": 276.0,
+    "formula": "=SUM(E33:E41)"
+  },
+  {
+    "type": "IAS_ROW_FORMULA_OVERWRITTEN",
+    "unit": "PRIMER",
+    "pkd": "Kuala Kangsar",
+    "sheet": "PKD KUALA KANGSAR",
+    "sheet_val": 1485.0,
+    "true_val": 892.0,
+    "diff": -593.0,
+    "formula": "Row E != C*D"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "PRIMER",
+    "pkd": "Kuala Kangsar",
+    "sheet": "PKD KUALA KANGSAR",
+    "sheet_val": 2.197019098,
+    "true_val": 5.417655651596863,
+    "diff": 3.2206365535968624,
+    "formula": "=F21*F31+F53"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_HSA_SUM",
+    "unit": "PRIMER",
+    "pkd": "Kerian",
+    "sheet": "PKD KERIAN",
+    "sheet_val": 0.856918239,
+    "true_val": 1.059748427672956,
+    "diff": 0.2028301886729561,
+    "formula": "=SUM(F13:F17)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_CAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Kerian",
+    "sheet": "PKD KERIAN",
+    "sheet_val": 0.2676886792,
+    "true_val": 0.496462264216,
+    "diff": 0.22877358501599998,
+    "formula": "=SUM(D23:D25)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_IAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Kerian",
+    "sheet": "PKD KERIAN",
+    "sheet_val": 1140.0,
+    "true_val": 1604.0,
+    "diff": 464.0,
+    "formula": "=SUM(E33:E41)"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "PRIMER",
+    "pkd": "Kerian",
+    "sheet": "PKD KERIAN",
+    "sheet_val": 1.842325474,
+    "true_val": 3.0503604939899693,
+    "diff": 1.2080350199899694,
+    "formula": "=F21*F31+F53"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_HSA_SUM",
+    "unit": "PRIMER",
+    "pkd": "Kampar",
+    "sheet": "PKD KAMPAR",
+    "sheet_val": 0.5743907233,
+    "true_val": 0.7748624213836478,
+    "diff": 0.20047169808364784,
+    "formula": "=SUM(F13:F17)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_CAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Kampar",
+    "sheet": "PKD KAMPAR",
+    "sheet_val": 0.2676886792,
+    "true_val": 0.496462264216,
+    "diff": 0.22877358501599998,
+    "formula": "=SUM(D23:D25)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_IAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Kampar",
+    "sheet": "PKD KAMPAR",
+    "sheet_val": 600.0,
+    "true_val": 1080.0,
+    "diff": 480.0,
+    "formula": "=SUM(E33:E41)"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "PRIMER",
+    "pkd": "Kampar",
+    "sheet": "PKD KAMPAR",
+    "sheet_val": 1.138126779,
+    "true_val": 2.1756292992429,
+    "diff": 1.0375025202429,
+    "formula": "=F21*F31+F53"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_HSA_SUM",
+    "unit": "PRIMER",
+    "pkd": "Batang Padang",
+    "sheet": "PKD BATANG PADANG",
+    "sheet_val": 0.4220715409,
+    "true_val": 0.6154677672955975,
+    "diff": 0.1933962263955975,
+    "formula": "=SUM(F13:F17)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_CAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Batang Padang",
+    "sheet": "PKD BATANG PADANG",
+    "sheet_val": 0.2676886792,
+    "true_val": 0.496462264216,
+    "diff": 0.22877358501599998,
+    "formula": "=SUM(D23:D25)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_IAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Batang Padang",
+    "sheet": "PKD BATANG PADANG",
+    "sheet_val": 1200.0,
+    "true_val": 1600.0,
+    "diff": 400.0,
+    "formula": "=SUM(E33:E41)"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "PRIMER",
+    "pkd": "Batang Padang",
+    "sheet": "PKD BATANG PADANG",
+    "sheet_val": 1.283902511,
+    "true_val": 2.1656835021389766,
+    "diff": 0.8817809911389767,
+    "formula": "=F21*F31+F53"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_HSA_SUM",
+    "unit": "PRIMER",
+    "pkd": "Muallim",
+    "sheet": "PKD MUALIM",
+    "sheet_val": 0.4176493711,
+    "true_val": 0.6204795597484276,
+    "diff": 0.2028301886484276,
+    "formula": "=SUM(F13:F17)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_CAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Muallim",
+    "sheet": "PKD MUALIM",
+    "sheet_val": 0.2676886792,
+    "true_val": 0.496462264216,
+    "diff": 0.22877358501599998,
+    "formula": "=SUM(D23:D25)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_IAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Muallim",
+    "sheet": "PKD MUALIM",
+    "sheet_val": 580.0,
+    "true_val": 812.0,
+    "diff": 232.0,
+    "formula": "=SUM(E33:E41)"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "PRIMER",
+    "pkd": "Muallim",
+    "sheet": "PKD MUALIM",
+    "sheet_val": 0.9122978256,
+    "true_val": 1.7110140222233343,
+    "diff": 0.7987161966233344,
+    "formula": "=F21*F31+F53"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_HSA_SUM",
+    "unit": "PRIMER",
+    "pkd": "Hulu Perak",
+    "sheet": "PKD HULU PERAK",
+    "sheet_val": 0.5768474843,
+    "true_val": 0.7372248427672956,
+    "diff": 0.16037735846729562,
+    "formula": "=SUM(F13:F17)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_CAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Hulu Perak",
+    "sheet": "PKD HULU PERAK",
+    "sheet_val": 0.2676886792,
+    "true_val": 0.496462264216,
+    "diff": 0.22877358501599998,
+    "formula": "=SUM(D23:D25)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_IAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Hulu Perak",
+    "sheet": "PKD HULU PERAK",
+    "sheet_val": 384.0,
+    "true_val": 544.0,
+    "diff": 160.0,
+    "formula": "=SUM(E33:E41)"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "PRIMER",
+    "pkd": "Hulu Perak",
+    "sheet": "PKD HULU PERAK",
+    "sheet_val": 1.014123092,
+    "true_val": 1.7848452714247796,
+    "diff": 0.7707221794247796,
+    "formula": "=F21*F31+F53"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_HSA_SUM",
+    "unit": "PRIMER",
+    "pkd": "Perak Tengah",
+    "sheet": "PKD PERAK TENGAH",
+    "sheet_val": 0.5208333333,
+    "true_val": 0.7236635220125787,
+    "diff": 0.20283018871257863,
+    "formula": "=SUM(F13:F17)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_CAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Perak Tengah",
+    "sheet": "PKD PERAK TENGAH",
+    "sheet_val": 0.2676886792,
+    "true_val": 0.496462264216,
+    "diff": 0.22877358501599998,
+    "formula": "=SUM(D23:D25)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_IAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Perak Tengah",
+    "sheet": "PKD PERAK TENGAH",
+    "sheet_val": 564.0,
+    "true_val": 628.0,
+    "diff": 64.0,
+    "formula": "=SUM(E33:E41)"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "PRIMER",
+    "pkd": "Perak Tengah",
+    "sheet": "PKD PERAK TENGAH",
+    "sheet_val": 1.043765635,
+    "true_val": 1.807441488998959,
+    "diff": 0.763675853998959,
+    "formula": "=F21*F31+F53"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_HSA_SUM",
+    "unit": "PRIMER",
+    "pkd": "Hilir Perak",
+    "sheet": "PKD HILIR PERAK",
+    "sheet_val": 0.3301886792,
+    "true_val": 0.49056603773584906,
+    "diff": 0.16037735853584906,
+    "formula": "=SUM(F13:F17)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_CAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Hilir Perak",
+    "sheet": "PKD HILIR PERAK",
+    "sheet_val": 0.2676886792,
+    "true_val": 0.496462264216,
+    "diff": 0.22877358501599998,
+    "formula": "=SUM(D23:D25)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_IAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Hilir Perak",
+    "sheet": "PKD HILIR PERAK",
+    "sheet_val": 1060.0,
+    "true_val": 1116.0,
+    "diff": 56.0,
+    "formula": "=SUM(E33:E41)"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "PRIMER",
+    "pkd": "Hilir Perak",
+    "sheet": "PKD HILIR PERAK",
+    "sheet_val": 1.075885668,
+    "true_val": 1.6322577439286192,
+    "diff": 0.5563720759286193,
+    "formula": "=F21*F31+F53"
+  },
+  {
+    "type": "SUMMARY_VS_SHEET_IAF_MISMATCH",
+    "unit": "PRIMER",
+    "pkd": "Hilir Perak",
+    "sheet": "PKD HILIR PERAK",
+    "sheet_val": 0.625,
+    "summary_val": 0.7075471698,
+    "diff": 0.08254716979999999,
+    "formula": "='PKD BATANG PADANG'!F53"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_HSA_SUM",
+    "unit": "PRIMER",
+    "pkd": "Bagan Datuk",
+    "sheet": "PKD BAGAN DATUK",
+    "sheet_val": 0.6181210692,
+    "true_val": 0.7973663522012578,
+    "diff": 0.17924528300125786,
+    "formula": "=SUM(F13:F17)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_CAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Bagan Datuk",
+    "sheet": "PKD BAGAN DATUK",
+    "sheet_val": 0.2676886792,
+    "true_val": 0.496462264216,
+    "diff": 0.22877358501599998,
+    "formula": "=SUM(D23:D25)"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_IAS_SUM",
+    "unit": "PRIMER",
+    "pkd": "Bagan Datuk",
+    "sheet": "PKD BAGAN DATUK",
+    "sheet_val": 564.0,
+    "true_val": 976.0,
+    "diff": 412.0,
+    "formula": "=SUM(E33:E41)"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "PRIMER",
+    "pkd": "Bagan Datuk",
+    "sheet": "PKD BAGAN DATUK",
+    "sheet_val": 1.176615876,
+    "true_val": 2.1590001916823565,
+    "diff": 0.9823843156823564,
+    "formula": "=F21*F31+F53"
+  },
+  {
+    "type": "TRUNCATED_OR_WRONG_HSA_SUM",
+    "unit": "TB_KUSTA",
+    "pkd": "Batang Padang",
+    "sheet": "Batang Padang",
+    "sheet_val": 0.470764544,
+    "true_val": 0.9855051101103479,
+    "diff": 0.5147405661103479,
+    "formula": "=SUM(F13:F22)"
+  },
+  {
+    "type": "SHEET_REQUIRED_FORMULA_ERROR",
+    "unit": "TB_KUSTA",
+    "pkd": "Batang Padang",
+    "sheet": "Batang Padang",
+    "sheet_val": 1.504430263,
+    "true_val": 2.6715425627964793,
+    "diff": 1.1671122997964793,
+    "formula": "=(F29*F37)+F49"
+  },
+  {
+    "type": "IAS_ROW_FORMULA_OVERWRITTEN",
+    "unit": "TB_KUSTA",
+    "pkd": "Muallim",
+    "sheet": "Muallim",
+    "sheet_val": 195.2,
+    "true_val": 513.2,
+    "diff": 318.00000000000006,
+    "formula": "Row E != C*D"
+  },
+  {
+    "type": "SUMMARY_VS_SHEET_REQ_MISMATCH",
+    "unit": "TB_KUSTA",
+    "pkd": "Bagan Datuk",
+    "sheet": "Bagan Datuk",
+    "sheet_val": 1.075990062,
+    "summary_val": 0.33,
+    "diff": -0.745990062,
+    "formula": "='Bagan Datuk'!F54"
+  },
+  {
+    "type": "SUMMARY_VS_SHEET_HSA_MISMATCH",
+    "unit": "VEKTOR",
+    "pkd": "Larut, Matang dan Selama",
+    "sheet": "LMS",
+    "sheet_val": 0.9542417095,
+    "summary_val": 0.63,
+    "diff": -0.3242417095,
+    "formula": "Summary HSA"
+  },
+  {
+    "type": "SUMMARY_VS_SHEET_ACT24_MISMATCH",
+    "unit": "VEKTOR",
+    "pkd": "Kinta",
+    "sheet": "Kinta",
+    "sheet_val": 1.0,
+    "summary_val": 2.0,
+    "diff": 1.0,
+    "formula": "2.0"
+  },
+  {
+    "type": "SUMMARY_VS_SHEET_HSA_MISMATCH",
+    "unit": "VEKTOR",
+    "pkd": "Kinta",
+    "sheet": "Kinta",
+    "sheet_val": 2.255601415,
+    "summary_val": 2.2,
+    "diff": -0.05560141499999993,
+    "formula": "Summary HSA"
+  },
+  {
+    "type": "SUMMARY_VS_SHEET_IAF_MISMATCH",
+    "unit": "VEKTOR",
+    "pkd": "Kinta",
+    "sheet": "Kinta",
+    "sheet_val": 0.2676886792,
+    "summary_val": 0.3,
+    "diff": 0.03231132079999999,
+    "formula": "0.3"
+  },
+  {
+    "type": "SUMMARY_VS_SHEET_HSA_MISMATCH",
+    "unit": "VEKTOR",
+    "pkd": "Manjung",
+    "sheet": "Manjung.",
+    "sheet_val": 1.218097842,
+    "summary_val": 0.86,
+    "diff": -0.35809784199999994,
+    "formula": "Summary HSA"
+  },
+  {
+    "type": "SUMMARY_VS_SHEET_IAF_MISMATCH",
+    "unit": "VEKTOR",
+    "pkd": "Manjung",
+    "sheet": "Manjung.",
+    "sheet_val": 0.2884433962,
+    "summary_val": 0.32,
+    "diff": 0.03155660380000003,
+    "formula": "0.32"
+  },
+  {
+    "type": "SUMMARY_VS_SHEET_REQ_MISMATCH",
+    "unit": "VEKTOR",
+    "pkd": "Kuala Kangsar",
+    "sheet": "Kuala Kangsar",
+    "sheet_val": 1.023418327,
+    "summary_val": 0.98,
+    "diff": -0.04341832699999992,
+    "formula": "0.98"
+  },
+  {
+    "type": "SUMMARY_VS_SHEET_HSA_MISMATCH",
+    "unit": "VEKTOR",
+    "pkd": "Kuala Kangsar",
+    "sheet": "Kuala Kangsar",
+    "sheet_val": 0.5474646226,
+    "summary_val": 0.49,
+    "diff": -0.05746462259999996,
+    "formula": "Summary HSA"
+  },
+  {
+    "type": "SUMMARY_VS_SHEET_IAF_MISMATCH",
+    "unit": "VEKTOR",
+    "pkd": "Kuala Kangsar",
+    "sheet": "Kuala Kangsar",
+    "sheet_val": 0.2117924528,
+    "summary_val": 0.25,
+    "diff": 0.0382075472,
+    "formula": "0.25"
+  },
+  {
+    "type": "SUMMARY_VS_SHEET_HSA_MISMATCH",
+    "unit": "VEKTOR",
+    "pkd": "Kerian",
+    "sheet": "Kerian",
+    "sheet_val": 0.2803923671,
+    "summary_val": 0.18,
+    "diff": -0.10039236709999999,
+    "formula": "Summary HSA"
+  },
+  {
+    "type": "SUMMARY_VS_SHEET_HSA_MISMATCH",
+    "unit": "VEKTOR",
+    "pkd": "Kampar",
+    "sheet": "Kampar",
+    "sheet_val": 0.3239976415,
+    "summary_val": 0.27,
+    "diff": -0.05399764149999997,
+    "formula": "Summary HSA"
+  },
+  {
+    "type": "SUMMARY_VS_SHEET_REQ_MISMATCH",
+    "unit": "VEKTOR",
+    "pkd": "Batang Padang",
+    "sheet": "Batang Padang",
+    "sheet_val": 1.082140069,
+    "summary_val": 0.92,
+    "diff": -0.162140069,
+    "formula": "0.92"
+  },
+  {
+    "type": "SUMMARY_VS_SHEET_HSA_MISMATCH",
+    "unit": "VEKTOR",
+    "pkd": "Batang Padang",
+    "sheet": "Batang Padang",
+    "sheet_val": 0.4769064465,
+    "summary_val": 0.4,
+    "diff": -0.0769064465,
+    "formula": "Summary HSA"
+  },
+  {
+    "type": "SUMMARY_VS_SHEET_HSA_MISMATCH",
+    "unit": "VEKTOR",
+    "pkd": "Muallim",
+    "sheet": "Muallim",
+    "sheet_val": 0.2128627073,
+    "summary_val": 0.16,
+    "diff": -0.052862707300000006,
+    "formula": "Summary HSA"
+  },
+  {
+    "type": "SUMMARY_VS_SHEET_REQ_MISMATCH",
+    "unit": "VEKTOR",
+    "pkd": "Hulu Perak",
+    "sheet": "Hulu Perak",
+    "sheet_val": 1.091464078,
+    "summary_val": 0.92,
+    "diff": -0.17146407799999996,
+    "formula": "0.92"
+  },
+  {
+    "type": "SUMMARY_VS_SHEET_HSA_MISMATCH",
+    "unit": "VEKTOR",
+    "pkd": "Hulu Perak",
+    "sheet": "Hulu Perak",
+    "sheet_val": 0.4831957547,
+    "summary_val": 0.38,
+    "diff": -0.10319575469999998,
+    "formula": "Summary HSA"
+  },
+  {
+    "type": "SUMMARY_VS_SHEET_HSA_MISMATCH",
+    "unit": "VEKTOR",
+    "pkd": "Perak Tengah",
+    "sheet": "Perak Tengah",
+    "sheet_val": 0.2445951258,
+    "summary_val": 0.2,
+    "diff": -0.044595125799999996,
+    "formula": "Summary HSA"
+  },
+  {
+    "type": "SUMMARY_VS_SHEET_HSA_MISMATCH",
+    "unit": "VEKTOR",
+    "pkd": "Hilir Perak",
+    "sheet": "Hilir Perak",
+    "sheet_val": 0.3248820755,
+    "summary_val": 0.27,
+    "diff": -0.05488207549999996,
+    "formula": "Summary HSA"
+  },
+  {
+    "type": "SUMMARY_VS_SHEET_HSA_MISMATCH",
+    "unit": "VEKTOR",
+    "pkd": "Bagan Datuk",
+    "sheet": "Bagan Datuk",
+    "sheet_val": 0.1831761006,
+    "summary_val": 0.13,
+    "diff": -0.0531761006,
+    "formula": "Summary HSA"
+  }
+]

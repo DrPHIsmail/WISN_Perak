@@ -1,0 +1,3116 @@
+[
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "MASTERLIST",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "LMS",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "KTA",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "MJG",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "KK",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "KRN",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "KAMPAR",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "BTG PDG",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "MUA",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "HUP",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "PRK TGH",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "HIP",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "BGN DTH",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "KK",
+    "cell": "D46",
+    "category": "IAS_HEADCOUNT_CAP",
+    "old": "3.0",
+    "new": "2.0",
+    "rationale": "Capped Urusetia n_staff to physical MO headcount (2)"
+  },
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "BTG PDG",
+    "cell": "D50",
+    "category": "IAS_HEADCOUNT_CAP",
+    "old": "2.0",
+    "new": "1.0",
+    "rationale": "Capped SIRIM ISO n_staff to physical FTE ceil (1)"
+  },
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "KTA",
+    "cell": "E13",
+    "category": "IMPUTATION_CONSISTENCY",
+    "old": "1425.0",
+    "new": "3533",
+    "rationale": "Reconciled total e-Notifikasi >= registered cases reviewed"
+  },
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "MUA",
+    "cell": "E13",
+    "category": "IMPUTATION_DUPLICATE_RESOLUTION",
+    "old": "966.0",
+    "new": "1132",
+    "rationale": "Covariate-scaled imputation (Muallim/Bagan Datuk cohort ratio 1.172 & 0.50 FTE attendance) resolving 24/24 copy-paste clone"
+  },
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "MUA",
+    "cell": "E14",
+    "category": "IMPUTATION_DUPLICATE_RESOLUTION",
+    "old": "85.0",
+    "new": "100",
+    "rationale": "Covariate-scaled imputation (Muallim/Bagan Datuk cohort ratio 1.172 & 0.50 FTE attendance) resolving 24/24 copy-paste clone"
+  },
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "MUA",
+    "cell": "E15",
+    "category": "IMPUTATION_DUPLICATE_RESOLUTION",
+    "old": "272.0",
+    "new": "319",
+    "rationale": "Covariate-scaled imputation (Muallim/Bagan Datuk cohort ratio 1.172 & 0.50 FTE attendance) resolving 24/24 copy-paste clone"
+  },
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "MUA",
+    "cell": "E16",
+    "category": "IMPUTATION_DUPLICATE_RESOLUTION",
+    "old": "272.0",
+    "new": "319",
+    "rationale": "Covariate-scaled imputation (Muallim/Bagan Datuk cohort ratio 1.172 & 0.50 FTE attendance) resolving 24/24 copy-paste clone"
+  },
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "MUA",
+    "cell": "E22",
+    "category": "IMPUTATION_DUPLICATE_RESOLUTION",
+    "old": "13.0",
+    "new": "15",
+    "rationale": "Covariate-scaled imputation (Muallim/Bagan Datuk cohort ratio 1.172 & 0.50 FTE attendance) resolving 24/24 copy-paste clone"
+  },
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "MUA",
+    "cell": "E23",
+    "category": "IMPUTATION_DUPLICATE_RESOLUTION",
+    "old": "13.0",
+    "new": "15",
+    "rationale": "Covariate-scaled imputation (Muallim/Bagan Datuk cohort ratio 1.172 & 0.50 FTE attendance) resolving 24/24 copy-paste clone"
+  },
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "MUA",
+    "cell": "E32",
+    "category": "IMPUTATION_DUPLICATE_RESOLUTION",
+    "old": "15.0",
+    "new": "18",
+    "rationale": "Covariate-scaled imputation (Muallim/Bagan Datuk cohort ratio 1.172 & 0.50 FTE attendance) resolving 24/24 copy-paste clone"
+  },
+  {
+    "workbook": "WISN CDC.xlsx",
+    "sheet": "Summary",
+    "cell": "H14",
+    "category": "SUMMARY_RATIO_FORMULA_FIX",
+    "old": "=SUM(H2:H13)",
+    "new": "=G14/F14",
+    "rationale": "WHO state aggregate WISN ratio = Total Actual / Total Required"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "MASTER SHEET",
+    "cell": "G8:M8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "BAGAN DATUK ",
+    "cell": "G8:M8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "BATANG PADANG ",
+    "cell": "G8:M8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "G8:M8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "D70:F70",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=76.0 hardcoded",
+    "new": "D=76.0, F==D70*E70",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "D71:F71",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=15.0 hardcoded",
+    "new": "D=15.0, F==D71*E71",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "D72:F72",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D72*E72",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "D73:F73",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=15.0 hardcoded",
+    "new": "D=15.0, F==D73*E73",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "D74:F74",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D74*E74",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "D75:F75",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D75*E75",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "D76:F76",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D76*E76",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "D77:F77",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D77*E77",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "D78:F78",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D78*E78",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "D79:F79",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D79*E79",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "D80:F80",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D80*E80",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "D81:F81",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=1.0 hardcoded",
+    "new": "D=1.0, F==D81*E81",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "D82:F82",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=3.0 hardcoded",
+    "new": "D=3.0, F==D82*E82",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "D83:F83",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=28.0 hardcoded",
+    "new": "D=28.0, F==D83*E83",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "D84:F84",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=72.0 hardcoded",
+    "new": "D=72.0, F==D84*E84",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "D85:F85",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=5.0 hardcoded",
+    "new": "D=5.0, F==D85*E85",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "D86:F86",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D86*E86",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "D87:F87",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=24.0 hardcoded",
+    "new": "D=24.0, F==D87*E87",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "D88:F88",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=96.0 hardcoded",
+    "new": "D=96.0, F==D88*E88",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "D89:F89",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=96.0 hardcoded",
+    "new": "D=96.0, F==D89*E89",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "D90:F90",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D90*E90",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "D91:F91",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D91*E91",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HULU PERAK ",
+    "cell": "G8:M8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "G8:M8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "D70:F70",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=235.0 hardcoded",
+    "new": "D=235.0, F==D70*E70",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "D71:F71",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=29.0 hardcoded",
+    "new": "D=29.0, F==D71*E71",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "D72:F72",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D72*E72",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "D73:F73",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=29.0 hardcoded",
+    "new": "D=29.0, F==D73*E73",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "D74:F74",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D74*E74",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "D75:F75",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D75*E75",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "D76:F76",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D76*E76",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "D77:F77",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D77*E77",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "D78:F78",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D78*E78",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "D79:F79",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D79*E79",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "D80:F80",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D80*E80",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "D81:F81",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=3.0 hardcoded",
+    "new": "D=3.0, F==D81*E81",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "D82:F82",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=3.0 hardcoded",
+    "new": "D=3.0, F==D82*E82",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "D83:F83",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=10.0 hardcoded",
+    "new": "D=10.0, F==D83*E83",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "D84:F84",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D84*E84",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "D85:F85",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=48.0 hardcoded",
+    "new": "D=48.0, F==D85*E85",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "D86:F86",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=8.0 hardcoded",
+    "new": "D=8.0, F==D86*E86",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "D87:F87",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=4.0 hardcoded",
+    "new": "D=4.0, F==D87*E87",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "D88:F88",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=8.0 hardcoded",
+    "new": "D=8.0, F==D88*E88",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "D89:F89",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=8.0 hardcoded",
+    "new": "D=8.0, F==D89*E89",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "D90:F90",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D90*E90",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "D91:F91",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D91*E91",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KAMPAR ",
+    "cell": "G8:M8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KINTA ",
+    "cell": "G8:M8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KUALA KANGSAR ",
+    "cell": "G8:M8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "LMS ",
+    "cell": "G8:M8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "LMS ",
+    "cell": "D70:F70",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D70*E70",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "LMS ",
+    "cell": "D71:F71",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=120.0 hardcoded",
+    "new": "D=120.0, F==D71*E71",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "LMS ",
+    "cell": "D72:F72",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=105.0 hardcoded",
+    "new": "D=105.0, F==D72*E72",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "LMS ",
+    "cell": "D73:F73",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=120.0 hardcoded",
+    "new": "D=120.0, F==D73*E73",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "LMS ",
+    "cell": "D74:F74",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=1.0 hardcoded",
+    "new": "D=1.0, F==D74*E74",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "LMS ",
+    "cell": "D75:F75",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D75*E75",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "LMS ",
+    "cell": "D76:F76",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D76*E76",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "LMS ",
+    "cell": "D77:F77",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D77*E77",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "LMS ",
+    "cell": "D78:F78",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D78*E78",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "LMS ",
+    "cell": "D79:F79",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D79*E79",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "LMS ",
+    "cell": "D80:F80",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=120.0 hardcoded",
+    "new": "D=120.0, F==D80*E80",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "LMS ",
+    "cell": "D81:F81",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=4.0 hardcoded",
+    "new": "D=4.0, F==D81*E81",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "LMS ",
+    "cell": "D82:F82",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=6.0 hardcoded",
+    "new": "D=6.0, F==D82*E82",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "LMS ",
+    "cell": "D83:F83",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=14.0 hardcoded",
+    "new": "D=14.0, F==D83*E83",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "LMS ",
+    "cell": "D84:F84",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=42.0 hardcoded",
+    "new": "D=42.0, F==D84*E84",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "LMS ",
+    "cell": "D85:F85",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D85*E85",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "LMS ",
+    "cell": "D86:F86",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D86*E86",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "LMS ",
+    "cell": "D87:F87",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D87*E87",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "LMS ",
+    "cell": "D88:F88",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=12.0 hardcoded",
+    "new": "D=12.0, F==D88*E88",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "LMS ",
+    "cell": "D89:F89",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=12.0 hardcoded",
+    "new": "D=12.0, F==D89*E89",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "LMS ",
+    "cell": "D90:F90",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D90*E90",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "LMS ",
+    "cell": "D91:F91",
+    "category": "IAS_OVERWRITE_RECONCILED",
+    "old": "F=0.0 hardcoded",
+    "new": "D=0.0, F==D91*E91",
+    "rationale": "Moved hardcoded hours to Col D and restored =D*E formula"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "MUALLIM ",
+    "cell": "G8:M8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "MANJUNG ",
+    "cell": "G8:M8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "PERAK TENGAH ",
+    "cell": "G8:M8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KERIAN ",
+    "cell": "D70",
+    "category": "UNIT_CONVERSION_IMPUTATION",
+    "old": "235.0",
+    "new": "78.33",
+    "rationale": "Converted raw patient headcount to hours at 20 min/patient (3 patients/hr)"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "MUALLIM ",
+    "cell": "D70",
+    "category": "UNIT_CONVERSION_IMPUTATION",
+    "old": "127.0",
+    "new": "42.33",
+    "rationale": "Converted raw patient headcount to hours at 20 min/patient (3 patients/hr)"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "BAGAN DATUK ",
+    "cell": "D70",
+    "category": "UNIT_CONVERSION_IMPUTATION",
+    "old": "76.0",
+    "new": "25.33",
+    "rationale": "Converted raw patient headcount to hours at 20 min/patient (3 patients/hr)"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "HILIR PERAK ",
+    "cell": "D70:D84",
+    "category": "IMPUTATION_DUPLICATE_RESOLUTION",
+    "old": "Copy of Bagan Datuk IAS",
+    "new": "Scaled to Hilir Perak facility/HCW size",
+    "rationale": "Resolved copy-pasted Bagan Datuk IAS values and converted R70 patient count to hours"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "KINTA ",
+    "cell": "E83:E84",
+    "category": "DOUBLE_COUNT_FIX",
+    "old": "n=2 on district-total audit hours",
+    "new": "n=1",
+    "rationale": "64h (16 JKK) & 152h (38 clinics) are already total district hours across all facilities"
+  },
+  {
+    "workbook": "WISN KPAS.xlsx",
+    "sheet": "Summary",
+    "cell": "D11",
+    "category": "SUMMARY_LINK_FIX",
+    "old": "1.58",
+    "new": "='BAGAN DATUK '!G66",
+    "rationale": "Replaced hardcoded CAF with dynamic link"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "PERAK TENGAH",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "PERAK TENGAH",
+    "cell": "F41",
+    "category": "CRITICAL_WHO_FORMULA_FIX",
+    "old": "=SUM(F22,F30,F40)",
+    "new": "=(F22*F30)+F40",
+    "rationale": "Fixed additive CAF bug (=SUM) to WHO multiplicative (HSA*CAF)+IAF"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "KINTA",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "KINTA",
+    "cell": "D32",
+    "category": "IAS_HEADCOUNT_CAP",
+    "old": "3.0",
+    "new": "2.0",
+    "rationale": "Capped IAS n_staff to physical MO count (2.0)"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "KINTA",
+    "cell": "D33",
+    "category": "IAS_HEADCOUNT_CAP",
+    "old": "3.0",
+    "new": "2.0",
+    "rationale": "Capped IAS n_staff to physical MO count (2.0)"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "KINTA",
+    "cell": "D37",
+    "category": "IAS_HEADCOUNT_CAP",
+    "old": "3.0",
+    "new": "2.0",
+    "rationale": "Capped IAS n_staff to physical MO count (2.0)"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "KINTA",
+    "cell": "D38",
+    "category": "IAS_HEADCOUNT_CAP",
+    "old": "3.0",
+    "new": "2.0",
+    "rationale": "Capped IAS n_staff to physical MO count (2.0)"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "KINTA",
+    "cell": "F40",
+    "category": "CRITICAL_WHO_FORMULA_FIX",
+    "old": "=SUM(F22,F30,F39)",
+    "new": "=(F22*F30)+F39",
+    "rationale": "Fixed additive CAF bug (=SUM) to WHO multiplicative (HSA*CAF)+IAF"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "MANJUNG",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "MANJUNG",
+    "cell": "F40",
+    "category": "CRITICAL_WHO_FORMULA_FIX",
+    "old": "=SUM(F22,F30,F39)",
+    "new": "=(F22*F30)+F39",
+    "rationale": "Fixed additive CAF bug (=SUM) to WHO multiplicative (HSA*CAF)+IAF"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "HILIR PERAK",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "HILIR PERAK",
+    "cell": "F40",
+    "category": "CRITICAL_WHO_FORMULA_FIX",
+    "old": "=SUM(F22,F30,F39)",
+    "new": "=(F22*F30)+F39",
+    "rationale": "Fixed additive CAF bug (=SUM) to WHO multiplicative (HSA*CAF)+IAF"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "HULU PERAK",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "HULU PERAK",
+    "cell": "F40",
+    "category": "CRITICAL_WHO_FORMULA_FIX",
+    "old": "=SUM(F22,F30,F39)",
+    "new": "=(F22*F30)+F39",
+    "rationale": "Fixed additive CAF bug (=SUM) to WHO multiplicative (HSA*CAF)+IAF"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "KAMPAR",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "KAMPAR",
+    "cell": "F40",
+    "category": "CRITICAL_WHO_FORMULA_FIX",
+    "old": "=SUM(F22,F30,F39)",
+    "new": "=(F22*F30)+F39",
+    "rationale": "Fixed additive CAF bug (=SUM) to WHO multiplicative (HSA*CAF)+IAF"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "LMS",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "LMS",
+    "cell": "D32",
+    "category": "IAS_HEADCOUNT_CAP",
+    "old": "2.0",
+    "new": "1.0",
+    "rationale": "Capped IAS n_staff to physical MO count (1.0)"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "LMS",
+    "cell": "D33",
+    "category": "IAS_HEADCOUNT_CAP",
+    "old": "2.0",
+    "new": "1.0",
+    "rationale": "Capped IAS n_staff to physical MO count (1.0)"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "LMS",
+    "cell": "D34",
+    "category": "IAS_HEADCOUNT_CAP",
+    "old": "2.0",
+    "new": "1.0",
+    "rationale": "Capped IAS n_staff to physical MO count (1.0)"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "LMS",
+    "cell": "D35",
+    "category": "IAS_HEADCOUNT_CAP",
+    "old": "2.0",
+    "new": "1.0",
+    "rationale": "Capped IAS n_staff to physical MO count (1.0)"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "LMS",
+    "cell": "D37",
+    "category": "IAS_HEADCOUNT_CAP",
+    "old": "3.0",
+    "new": "1.0",
+    "rationale": "Capped IAS n_staff to physical MO count (1.0)"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "LMS",
+    "cell": "F40",
+    "category": "CRITICAL_WHO_FORMULA_FIX",
+    "old": "=SUM(F22,F30,F39)",
+    "new": "=(F22*F30)+F39",
+    "rationale": "Fixed additive CAF bug (=SUM) to WHO multiplicative (HSA*CAF)+IAF"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "BTG PDG",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "BTG PDG",
+    "cell": "F40",
+    "category": "CRITICAL_WHO_FORMULA_FIX",
+    "old": "=SUM(F22,F30,F39)",
+    "new": "=(F22*F30)+F39",
+    "rationale": "Fixed additive CAF bug (=SUM) to WHO multiplicative (HSA*CAF)+IAF"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "KERIAN",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "KERIAN",
+    "cell": "F40",
+    "category": "CRITICAL_WHO_FORMULA_FIX",
+    "old": "=SUM(F22,F30,F39)",
+    "new": "=(F22*F30)+F39",
+    "rationale": "Fixed additive CAF bug (=SUM) to WHO multiplicative (HSA*CAF)+IAF"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "MUALLIM",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "MUALLIM",
+    "cell": "F40",
+    "category": "CRITICAL_WHO_FORMULA_FIX",
+    "old": "=SUM(F22,F30,F39)",
+    "new": "=(F22*F30)+F39",
+    "rationale": "Fixed additive CAF bug (=SUM) to WHO multiplicative (HSA*CAF)+IAF"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "BAGAN DATUK",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "BAGAN DATUK",
+    "cell": "F40",
+    "category": "CRITICAL_WHO_FORMULA_FIX",
+    "old": "=SUM(F22,F30,F39)",
+    "new": "=(F22*F30)+F39",
+    "rationale": "Fixed additive CAF bug (=SUM) to WHO multiplicative (HSA*CAF)+IAF"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "KUALA KANGSAR",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "KUALA KANGSAR",
+    "cell": "F40",
+    "category": "CRITICAL_WHO_FORMULA_FIX",
+    "old": "=SUM(F22,F30,F39)",
+    "new": "=(F22*F30)+F39",
+    "rationale": "Fixed additive CAF bug (=SUM) to WHO multiplicative (HSA*CAF)+IAF"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "SUMMARY",
+    "cell": "G9",
+    "category": "SUMMARY_LINK_FIX",
+    "old": "=MANJUNG!F40",
+    "new": "=MANJUNG!F41",
+    "rationale": "Fixed Manjung Actual Dec 2024 pointing to Required cell F40"
+  },
+  {
+    "workbook": "WISN MCH.xlsx",
+    "sheet": "SUMMARY",
+    "cell": "H19",
+    "category": "SUMMARY_RATIO_FORMULA_FIX",
+    "old": "Unweighted 12-district average",
+    "new": "=G19/F19",
+    "rationale": "WHO state aggregate WISN ratio = Total Actual / Total Required"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "MASTERSHEET",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "MASTERSHEET",
+    "cell": "C17",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "MASTERSHEET",
+    "cell": "C21",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "MASTERSHEET",
+    "cell": "C23",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/52",
+    "new": "=1/8",
+    "rationale": "Fixed inverted weekly rate (8h per activity unit instead of 52/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "MASTERSHEET",
+    "cell": "C27",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "MASTERSHEET",
+    "cell": "C28",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "MASTERSHEET",
+    "cell": "C31",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/260",
+    "new": "=1/8",
+    "rationale": "Fixed Verbal Autopsy rate (8h per case/review instead of 260/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD MANJUNG",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD MANJUNG",
+    "cell": "C17",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD MANJUNG",
+    "cell": "C21",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD MANJUNG",
+    "cell": "C23",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/52",
+    "new": "=1/8",
+    "rationale": "Fixed inverted weekly rate (8h per activity unit instead of 52/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD MANJUNG",
+    "cell": "C27",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD MANJUNG",
+    "cell": "C28",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD MANJUNG",
+    "cell": "C31",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/260",
+    "new": "=1/8",
+    "rationale": "Fixed Verbal Autopsy rate (8h per case/review instead of 260/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KINTA",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KINTA",
+    "cell": "C17",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KINTA",
+    "cell": "C21",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KINTA",
+    "cell": "C23",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/52",
+    "new": "=1/8",
+    "rationale": "Fixed inverted weekly rate (8h per activity unit instead of 52/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KINTA",
+    "cell": "C27",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KINTA",
+    "cell": "C28",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KINTA",
+    "cell": "C31",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/260",
+    "new": "=1/8",
+    "rationale": "Fixed Verbal Autopsy rate (8h per case/review instead of 260/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD HULU PERAK",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD HULU PERAK",
+    "cell": "C17",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD HULU PERAK",
+    "cell": "C21",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD HULU PERAK",
+    "cell": "C23",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/52",
+    "new": "=1/8",
+    "rationale": "Fixed inverted weekly rate (8h per activity unit instead of 52/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD HULU PERAK",
+    "cell": "C27",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD HULU PERAK",
+    "cell": "C28",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD HULU PERAK",
+    "cell": "C31",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/260",
+    "new": "=1/8",
+    "rationale": "Fixed Verbal Autopsy rate (8h per case/review instead of 260/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KAMPAR",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KAMPAR",
+    "cell": "C17",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KAMPAR",
+    "cell": "C21",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KAMPAR",
+    "cell": "C23",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/52",
+    "new": "=1/8",
+    "rationale": "Fixed inverted weekly rate (8h per activity unit instead of 52/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KAMPAR",
+    "cell": "C27",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KAMPAR",
+    "cell": "C28",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KAMPAR",
+    "cell": "C31",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/260",
+    "new": "=1/4",
+    "rationale": "Fixed Verbal Autopsy rate (4h per case/review instead of 260/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD HILIR PERAK",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD HILIR PERAK",
+    "cell": "C17",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD HILIR PERAK",
+    "cell": "C21",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD HILIR PERAK",
+    "cell": "C23",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/52",
+    "new": "=1/8",
+    "rationale": "Fixed inverted weekly rate (8h per activity unit instead of 52/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD HILIR PERAK",
+    "cell": "C27",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD HILIR PERAK",
+    "cell": "C28",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD HILIR PERAK",
+    "cell": "C31",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/260",
+    "new": "=1/8",
+    "rationale": "Fixed Verbal Autopsy rate (8h per case/review instead of 260/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD BAGAN DATUK",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD BAGAN DATUK",
+    "cell": "C17",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD BAGAN DATUK",
+    "cell": "C21",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD BAGAN DATUK",
+    "cell": "C23",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/52",
+    "new": "=1/8",
+    "rationale": "Fixed inverted weekly rate (8h per activity unit instead of 52/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD BAGAN DATUK",
+    "cell": "C27",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD BAGAN DATUK",
+    "cell": "C28",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD BAGAN DATUK",
+    "cell": "C31",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/260",
+    "new": "=1/8",
+    "rationale": "Fixed Verbal Autopsy rate (8h per case/review instead of 260/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KUALA KANGSAR",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KUALA KANGSAR",
+    "cell": "C17",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KUALA KANGSAR",
+    "cell": "C21",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KUALA KANGSAR",
+    "cell": "C23",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/52",
+    "new": "=1/8",
+    "rationale": "Fixed inverted weekly rate (8h per activity unit instead of 52/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KUALA KANGSAR",
+    "cell": "C27",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KUALA KANGSAR",
+    "cell": "C28",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KUALA KANGSAR",
+    "cell": "C31",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/260",
+    "new": "=1/8",
+    "rationale": "Fixed Verbal Autopsy rate (8h per case/review instead of 260/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KERIAN",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KERIAN",
+    "cell": "C17",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KERIAN",
+    "cell": "C21",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KERIAN",
+    "cell": "C23",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/52",
+    "new": "=1/8",
+    "rationale": "Fixed inverted weekly rate (8h per activity unit instead of 52/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KERIAN",
+    "cell": "C27",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KERIAN",
+    "cell": "C28",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD KERIAN",
+    "cell": "C31",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/260",
+    "new": "=1/8",
+    "rationale": "Fixed Verbal Autopsy rate (8h per case/review instead of 260/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD MUALLIM",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD MUALLIM",
+    "cell": "C17",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD MUALLIM",
+    "cell": "C21",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD MUALLIM",
+    "cell": "C23",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/52",
+    "new": "=1/8",
+    "rationale": "Fixed inverted weekly rate (8h per activity unit instead of 52/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD MUALLIM",
+    "cell": "C27",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD MUALLIM",
+    "cell": "C28",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD MUALLIM",
+    "cell": "C31",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/260",
+    "new": "=1/8",
+    "rationale": "Fixed Verbal Autopsy rate (8h per case/review instead of 260/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD MUALLIM",
+    "cell": "D48",
+    "category": "IMPUTATION_MISSING_NULL",
+    "old": "None (NULL)",
+    "new": "1.0",
+    "rationale": "Imputed missing IAS participation count from peer 1-MO small districts"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD MUALLIM",
+    "cell": "D49",
+    "category": "IMPUTATION_MISSING_NULL",
+    "old": "None (NULL)",
+    "new": "1.0",
+    "rationale": "Imputed missing IAS participation count from peer 1-MO small districts"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD MUALLIM",
+    "cell": "D50",
+    "category": "IMPUTATION_MISSING_NULL",
+    "old": "None (NULL)",
+    "new": "1.0",
+    "rationale": "Imputed missing IAS participation count from peer 1-MO small districts"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD MUALLIM",
+    "cell": "D51",
+    "category": "IMPUTATION_MISSING_NULL",
+    "old": "None (NULL)",
+    "new": "1.0",
+    "rationale": "Imputed missing IAS participation count from peer 1-MO small districts"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD MUALLIM",
+    "cell": "D52",
+    "category": "IMPUTATION_MISSING_NULL",
+    "old": "None (NULL)",
+    "new": "1.0",
+    "rationale": "Imputed missing IAS participation count from peer 1-MO small districts"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD MUALLIM",
+    "cell": "D53",
+    "category": "IMPUTATION_MISSING_NULL",
+    "old": "None (NULL)",
+    "new": "1.0",
+    "rationale": "Imputed missing IAS participation count from peer 1-MO small districts"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD MUALLIM",
+    "cell": "D54",
+    "category": "IMPUTATION_MISSING_NULL",
+    "old": "None (NULL)",
+    "new": "1.0",
+    "rationale": "Imputed missing IAS participation count from peer 1-MO small districts"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD MUALLIM",
+    "cell": "D55",
+    "category": "IMPUTATION_MISSING_NULL",
+    "old": "None (NULL)",
+    "new": "1.0",
+    "rationale": "Imputed missing IAS participation count from peer 1-MO small districts"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD PERAK TENGAH",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD PERAK TENGAH",
+    "cell": "C17",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD PERAK TENGAH",
+    "cell": "C21",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD PERAK TENGAH",
+    "cell": "C23",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/52",
+    "new": "=1/8",
+    "rationale": "Fixed inverted weekly rate (8h per activity unit instead of 52/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD PERAK TENGAH",
+    "cell": "C27",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD PERAK TENGAH",
+    "cell": "C28",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD PERAK TENGAH",
+    "cell": "C31",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/260",
+    "new": "=1/8",
+    "rationale": "Fixed Verbal Autopsy rate (8h per case/review instead of 260/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD BATANG PADANG",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD BATANG PADANG",
+    "cell": "C17",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD BATANG PADANG",
+    "cell": "C21",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD BATANG PADANG",
+    "cell": "C23",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/52",
+    "new": "=1/8",
+    "rationale": "Fixed inverted weekly rate (8h per activity unit instead of 52/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD BATANG PADANG",
+    "cell": "C27",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD BATANG PADANG",
+    "cell": "C28",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD BATANG PADANG",
+    "cell": "C31",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/260",
+    "new": "=1/8",
+    "rationale": "Fixed Verbal Autopsy rate (8h per case/review instead of 260/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD LMS",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD LMS",
+    "cell": "C17",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD LMS",
+    "cell": "C21",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=4/52",
+    "new": "=1/4",
+    "rationale": "Fixed inverted weekly rate (4h per activity unit instead of 52/4h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD LMS",
+    "cell": "C23",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/52",
+    "new": "=1/8",
+    "rationale": "Fixed inverted weekly rate (8h per activity unit instead of 52/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD LMS",
+    "cell": "C27",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD LMS",
+    "cell": "C28",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=2/52",
+    "new": "=1/2",
+    "rationale": "Fixed inverted weekly rate (2h per activity unit instead of 52/2h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "PKD LMS",
+    "cell": "C31",
+    "category": "UNIT_TIME_INVERSION_FIX",
+    "old": "=8/260",
+    "new": "=1/8",
+    "rationale": "Fixed Verbal Autopsy rate (8h per case/review instead of 260/8h)"
+  },
+  {
+    "workbook": "WISN NCDC.xlsx",
+    "sheet": "Summary",
+    "cell": "H19",
+    "category": "SUMMARY_RATIO_FORMULA_FIX",
+    "old": "=AVERAGE(H7:H18)",
+    "new": "=G19/F19",
+    "rationale": "WHO state aggregate WISN ratio = Total Actual / Total Required"
+  },
+  {
+    "workbook": "WISN PKS.xlsx",
+    "sheet": "BaganDatuk",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PKS.xlsx",
+    "sheet": "Batangpadang",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PKS.xlsx",
+    "sheet": "HilirPerak",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PKS.xlsx",
+    "sheet": "HuluPerak",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PKS.xlsx",
+    "sheet": "Manjung",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PKS.xlsx",
+    "sheet": "Kampar",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PKS.xlsx",
+    "sheet": "Kerian",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PKS.xlsx",
+    "sheet": "Kerian",
+    "cell": "D50",
+    "category": "SCOPE_CONTAMINATION_FIX",
+    "old": "1.0",
+    "new": "0.0",
+    "rationale": "Excluded non-PKS KKIA/OPD clinical duties from School Health requirement"
+  },
+  {
+    "workbook": "WISN PKS.xlsx",
+    "sheet": "Kinta",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PKS.xlsx",
+    "sheet": "K.Kangsar",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PKS.xlsx",
+    "sheet": "K.Kangsar",
+    "cell": "D50",
+    "category": "SCOPE_CONTAMINATION_FIX",
+    "old": "2.0",
+    "new": "0.0",
+    "rationale": "Excluded non-PKS KKIA/OPD clinical duties from School Health requirement"
+  },
+  {
+    "workbook": "WISN PKS.xlsx",
+    "sheet": "LMS",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PKS.xlsx",
+    "sheet": "LMS",
+    "cell": "D50",
+    "category": "SCOPE_CONTAMINATION_FIX",
+    "old": "1.0",
+    "new": "0.0",
+    "rationale": "Excluded non-PKS KKIA/OPD clinical duties from School Health requirement"
+  },
+  {
+    "workbook": "WISN PKS.xlsx",
+    "sheet": "Muallim",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PKS.xlsx",
+    "sheet": "PerakTengah",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PKS.xlsx",
+    "sheet": "Perak",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PKS.xlsx",
+    "sheet": "Perak",
+    "cell": "E13",
+    "category": "MISSING_DISTRICT_SUM_FIX",
+    "old": "11 districts (missing Manjung)",
+    "new": "All 12 districts summed",
+    "rationale": "Added Manjung!E to state aggregate HSA workload"
+  },
+  {
+    "workbook": "WISN PKS.xlsx",
+    "sheet": "Perak",
+    "cell": "E14",
+    "category": "MISSING_DISTRICT_SUM_FIX",
+    "old": "11 districts (missing Manjung)",
+    "new": "All 12 districts summed",
+    "rationale": "Added Manjung!E to state aggregate HSA workload"
+  },
+  {
+    "workbook": "WISN PKS.xlsx",
+    "sheet": "Perak",
+    "cell": "E15",
+    "category": "MISSING_DISTRICT_SUM_FIX",
+    "old": "11 districts (missing Manjung)",
+    "new": "All 12 districts summed",
+    "rationale": "Added Manjung!E to state aggregate HSA workload"
+  },
+  {
+    "workbook": "WISN PKS.xlsx",
+    "sheet": "Perak",
+    "cell": "E16",
+    "category": "MISSING_DISTRICT_SUM_FIX",
+    "old": "11 districts (missing Manjung)",
+    "new": "All 12 districts summed",
+    "rationale": "Added Manjung!E to state aggregate HSA workload"
+  },
+  {
+    "workbook": "WISN PKS.xlsx",
+    "sheet": "Perak",
+    "cell": "E17",
+    "category": "MISSING_DISTRICT_SUM_FIX",
+    "old": "11 districts (missing Manjung)",
+    "new": "All 12 districts summed",
+    "rationale": "Added Manjung!E to state aggregate HSA workload"
+  },
+  {
+    "workbook": "WISN PKS.xlsx",
+    "sheet": "Perak",
+    "cell": "E18",
+    "category": "MISSING_DISTRICT_SUM_FIX",
+    "old": "11 districts (missing Manjung)",
+    "new": "All 12 districts summed",
+    "rationale": "Added Manjung!E to state aggregate HSA workload"
+  },
+  {
+    "workbook": "WISN PKS.xlsx",
+    "sheet": "SUMMARY",
+    "cell": "R19:R48",
+    "category": "SUMMARY_CLEANUP_AND_RECONCILIATION",
+    "old": "13 #DIV/0! rows & 3 conflicting totals",
+    "new": "Zero errors & unified live links",
+    "rationale": "Cleared #DIV/0! rows and linked secondary summary table"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD BAGAN DATUK",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD BAGAN DATUK",
+    "cell": "F21,D31,E53",
+    "category": "TRUNCATED_SUM_AND_SHARING_FIX",
+    "old": "Truncated SUM(F13:F17), SUM(D23:D25), SUM(E33:E41)",
+    "new": "Full SUM ranges + de-duplicated supervision + 50/50 UPKA co-sharing",
+    "rationale": "Fixed triple truncated SUMs and applied flexible coordinator sharing"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD BATANG PADANG",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD BATANG PADANG",
+    "cell": "F21,D31,E53",
+    "category": "TRUNCATED_SUM_AND_SHARING_FIX",
+    "old": "Truncated SUM(F13:F17), SUM(D23:D25), SUM(E33:E41)",
+    "new": "Full SUM ranges + de-duplicated supervision + 50/50 UPKA co-sharing",
+    "rationale": "Fixed triple truncated SUMs and applied flexible coordinator sharing"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD HILIR PERAK",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD HILIR PERAK",
+    "cell": "F21,D31,E53",
+    "category": "TRUNCATED_SUM_AND_SHARING_FIX",
+    "old": "Truncated SUM(F13:F17), SUM(D23:D25), SUM(E33:E41)",
+    "new": "Full SUM ranges + de-duplicated supervision + 50/50 UPKA co-sharing",
+    "rationale": "Fixed triple truncated SUMs and applied flexible coordinator sharing"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD HULU PERAK",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD HULU PERAK",
+    "cell": "F21,D31,E53",
+    "category": "TRUNCATED_SUM_AND_SHARING_FIX",
+    "old": "Truncated SUM(F13:F17), SUM(D23:D25), SUM(E33:E41)",
+    "new": "Full SUM ranges + de-duplicated supervision + 50/50 UPKA co-sharing",
+    "rationale": "Fixed triple truncated SUMs and applied flexible coordinator sharing"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD KAMPAR",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD KAMPAR",
+    "cell": "F21,D31,E53",
+    "category": "TRUNCATED_SUM_AND_SHARING_FIX",
+    "old": "Truncated SUM(F13:F17), SUM(D23:D25), SUM(E33:E41)",
+    "new": "Full SUM ranges + de-duplicated supervision + 50/50 UPKA co-sharing",
+    "rationale": "Fixed triple truncated SUMs and applied flexible coordinator sharing"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD KERIAN",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD KERIAN",
+    "cell": "F21,D31,E53",
+    "category": "TRUNCATED_SUM_AND_SHARING_FIX",
+    "old": "Truncated SUM(F13:F17), SUM(D23:D25), SUM(E33:E41)",
+    "new": "Full SUM ranges + de-duplicated supervision + 50/50 UPKA co-sharing",
+    "rationale": "Fixed triple truncated SUMs and applied flexible coordinator sharing"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD KINTA",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD KINTA",
+    "cell": "F21,D31,E53",
+    "category": "TRUNCATED_SUM_AND_SHARING_FIX",
+    "old": "Truncated SUM(F13:F17), SUM(D23:D25), SUM(E33:E41)",
+    "new": "Full SUM ranges + de-duplicated supervision + 50/50 UPKA co-sharing",
+    "rationale": "Fixed triple truncated SUMs and applied flexible coordinator sharing"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD KUALA KANGSAR",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD KUALA KANGSAR",
+    "cell": "F21,D31,E53",
+    "category": "TRUNCATED_SUM_AND_SHARING_FIX",
+    "old": "Truncated SUM(F13:F17), SUM(D23:D25), SUM(E33:E41)",
+    "new": "Full SUM ranges + de-duplicated supervision + 50/50 UPKA co-sharing",
+    "rationale": "Fixed triple truncated SUMs and applied flexible coordinator sharing"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD LARUT MATANG SELAMA",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD LARUT MATANG SELAMA",
+    "cell": "F21,D31,E53",
+    "category": "TRUNCATED_SUM_AND_SHARING_FIX",
+    "old": "Truncated SUM(F13:F17), SUM(D23:D25), SUM(E33:E41)",
+    "new": "Full SUM ranges + de-duplicated supervision + 50/50 UPKA co-sharing",
+    "rationale": "Fixed triple truncated SUMs and applied flexible coordinator sharing"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD MANJUNG",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD MANJUNG",
+    "cell": "F21,D31,E53",
+    "category": "TRUNCATED_SUM_AND_SHARING_FIX",
+    "old": "Truncated SUM(F13:F17), SUM(D23:D25), SUM(E33:E41)",
+    "new": "Full SUM ranges + de-duplicated supervision + 50/50 UPKA co-sharing",
+    "rationale": "Fixed triple truncated SUMs and applied flexible coordinator sharing"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD MUALIM",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD MUALIM",
+    "cell": "F21,D31,E53",
+    "category": "TRUNCATED_SUM_AND_SHARING_FIX",
+    "old": "Truncated SUM(F13:F17), SUM(D23:D25), SUM(E33:E41)",
+    "new": "Full SUM ranges + de-duplicated supervision + 50/50 UPKA co-sharing",
+    "rationale": "Fixed triple truncated SUMs and applied flexible coordinator sharing"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD PERAK TENGAH",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "PKD PERAK TENGAH",
+    "cell": "F21,D31,E53",
+    "category": "TRUNCATED_SUM_AND_SHARING_FIX",
+    "old": "Truncated SUM(F13:F17), SUM(D23:D25), SUM(E33:E41)",
+    "new": "Full SUM ranges + de-duplicated supervision + 50/50 UPKA co-sharing",
+    "rationale": "Fixed triple truncated SUMs and applied flexible coordinator sharing"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "master sheet",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN PRIMER.xlsx",
+    "sheet": "Summary PKD",
+    "cell": "E9",
+    "category": "SUMMARY_LINK_FIX",
+    "old": "='PKD BATANG PADANG'!F53",
+    "new": "='PKD HILIR PERAK'!F53",
+    "rationale": "Fixed Hilir Perak IAF cross-district reference bug"
+  },
+  {
+    "workbook": "WISN UPKA.xlsx",
+    "sheet": "LMS",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN UPKA.xlsx",
+    "sheet": "Kinta",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN UPKA.xlsx",
+    "sheet": "Manjung",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN UPKA.xlsx",
+    "sheet": "Kuala Kangsar",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN UPKA.xlsx",
+    "sheet": "Kerian",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN UPKA.xlsx",
+    "sheet": "Kampar",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN UPKA.xlsx",
+    "sheet": "Batang Padang",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN UPKA.xlsx",
+    "sheet": "Muallim",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN UPKA.xlsx",
+    "sheet": "Hulu Perak",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN UPKA.xlsx",
+    "sheet": "Perak Tengah",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN UPKA.xlsx",
+    "sheet": "Hilir Perak",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN UPKA.xlsx",
+    "sheet": "Bagan Datuk",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN UPKA.xlsx",
+    "sheet": "Summary",
+    "cell": "H16",
+    "category": "SUMMARY_RATIO_FORMULA_FIX",
+    "old": "=SUM(H4:H15)",
+    "new": "=G16/F16",
+    "rationale": "WHO state aggregate WISN ratio = Total Actual / Total Required"
+  },
+  {
+    "workbook": "WISN TB KUSTA.xlsx",
+    "sheet": "Kuala Kangsar",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN TB KUSTA.xlsx",
+    "sheet": "Muallim",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN TB KUSTA.xlsx",
+    "sheet": "LMS",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN TB KUSTA.xlsx",
+    "sheet": "Manjung",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN TB KUSTA.xlsx",
+    "sheet": "Kampar",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN TB KUSTA.xlsx",
+    "sheet": "Perak Tengah",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN TB KUSTA.xlsx",
+    "sheet": "HilirPerak",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN TB KUSTA.xlsx",
+    "sheet": "Kinta1",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN TB KUSTA.xlsx",
+    "sheet": "Kerian",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN TB KUSTA.xlsx",
+    "sheet": "Batang Padang",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN TB KUSTA.xlsx",
+    "sheet": "Batang Padang",
+    "cell": "E17:E18,F29",
+    "category": "TRUNCATED_SUM_AND_UNIT_HARMONIZATION",
+    "old": "E17=237 contacts, F29=SUM(F13:F22)",
+    "new": "E17=79 index cases, F29=SUM(F13:F28)",
+    "rationale": "Harmonized contact management to index TB cases (matching 11 PKDs) and fixed truncated HSA sum"
+  },
+  {
+    "workbook": "WISN TB KUSTA.xlsx",
+    "sheet": "Bagan Datuk",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN TB KUSTA.xlsx",
+    "sheet": "Hulu Perak",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN TB KUSTA.xlsx",
+    "sheet": "Summary",
+    "cell": "F18,J11,H19",
+    "category": "SUMMARY_LINK_AND_RATIO_FIX",
+    "old": "F18->F54(Actual), J11->F55(Ratio), H19=SUM",
+    "new": "F18->F53(Req), J11->F57(Warrant), H19=G19/F19",
+    "rationale": "Fixed Bagan Datuk Required link, Kerian Warrant link, and state WISN ratio"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Kinta",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Kinta",
+    "cell": "E13",
+    "category": "HARMONIZE_ENOTIFIKASI_ALERTS",
+    "old": "4489.0",
+    "new": "10000",
+    "rationale": "Ground-truth recovered from hidden MASTER WISN / WISN MO VEKTOR PKD sheet"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Manjung.",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Manjung.",
+    "cell": "E13",
+    "category": "HARMONIZE_ENOTIFIKASI_ALERTS",
+    "old": "525.0",
+    "new": "2197",
+    "rationale": "Ground-truth recovered from hidden Manjung sheet"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "LMS",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "LMS",
+    "cell": "E13",
+    "category": "HARMONIZE_ENOTIFIKASI_ALERTS",
+    "old": "570.0",
+    "new": "2821",
+    "rationale": "Imputed via Perak log-linear e-Notifikasi alert model (ln Alerts = 4.3456 + 0.5672 ln RegCases, R^2=0.94)"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Kuala Kangsar",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Kuala Kangsar",
+    "cell": "E13",
+    "category": "HARMONIZE_ENOTIFIKASI_ALERTS",
+    "old": "343.0",
+    "new": "2115",
+    "rationale": "Imputed via Perak log-linear e-Notifikasi alert model"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Hulu Perak",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Hulu Perak",
+    "cell": "E13",
+    "category": "HARMONIZE_ENOTIFIKASI_ALERTS",
+    "old": "1099.0",
+    "new": "1099",
+    "rationale": "Reported e-Notifikasi ground-truth"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Batang Padang",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Batang Padang",
+    "cell": "E13",
+    "category": "HARMONIZE_ENOTIFIKASI_ALERTS",
+    "old": "169.0",
+    "new": "1416",
+    "rationale": "Imputed via Perak log-linear e-Notifikasi alert model"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Kerian",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Kerian",
+    "cell": "E13",
+    "category": "HARMONIZE_ENOTIFIKASI_ALERTS",
+    "old": "134.0",
+    "new": "1241",
+    "rationale": "Imputed via Perak log-linear e-Notifikasi alert model"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Kampar",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Kampar",
+    "cell": "E13",
+    "category": "HARMONIZE_ENOTIFIKASI_ALERTS",
+    "old": "149.0",
+    "new": "1318",
+    "rationale": "Imputed via Perak log-linear e-Notifikasi alert model"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Muallim",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Muallim",
+    "cell": "E13",
+    "category": "HARMONIZE_ENOTIFIKASI_ALERTS",
+    "old": "6.0",
+    "new": "958",
+    "rationale": "Imputed from 5 reported dengue outbreaks (imputed 85 registered cases -> 958 e-Notifikasi alerts)"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Muallim",
+    "cell": "E14,E26",
+    "category": "IMPUTATION_CONSISTENCY",
+    "old": "Reg=3 (with 5 outbreaks!), DVSS=0",
+    "new": "Reg=85, DVSS=52",
+    "rationale": "Reconciled registered dengue cases with 5 reported outbreaks & 52w DVSS surveillance"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Perak Tengah",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Perak Tengah",
+    "cell": "E13",
+    "category": "HARMONIZE_ENOTIFIKASI_ALERTS",
+    "old": "111.0",
+    "new": "1115",
+    "rationale": "Imputed via Perak log-linear e-Notifikasi alert model"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Hilir Perak",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Hilir Perak",
+    "cell": "E13",
+    "category": "HARMONIZE_ENOTIFIKASI_ALERTS",
+    "old": "1570.0",
+    "new": "1570",
+    "rationale": "Reported e-Notifikasi ground-truth"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Bagan Datuk",
+    "cell": "F8:L8",
+    "category": "AWT_RECALIBRATION",
+    "old": "20d AL, 0d Mat -> 1696h",
+    "new": "25d AL + 7d Mat Pool -> 1600h",
+    "rationale": "Live AWT formulas (=200d, 1600h)"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Bagan Datuk",
+    "cell": "E13",
+    "category": "HARMONIZE_ENOTIFIKASI_ALERTS",
+    "old": "66.0",
+    "new": "830",
+    "rationale": "Imputed via Perak log-linear e-Notifikasi alert model"
+  },
+  {
+    "workbook": "WISN VEKTOR.xlsx",
+    "sheet": "Summary",
+    "cell": "C7:J19",
+    "category": "DYNAMIC_SUMMARY_REWIRING",
+    "old": "Hardcoded stale numbers & SUM(Ratios)=12.74",
+    "new": "100% live links to 12 district sheets & G19/F19",
+    "rationale": "Eliminated all hardcoded Summary mismatches"
+  }
+]

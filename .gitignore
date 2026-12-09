@@ -1,0 +1,16 @@
+# macOS & OS files
+.DS_Store
+Thumbs.db
+
+# Python bytecode & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets / environment variables
+.env
+.env.*
+*.secret*
